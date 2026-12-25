@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ReadyRN Support</title>
+  <meta name="description" content="Help and contact for the ReadyRN NCLEX-RN study app: saving and resetting progress, and reporting a question error.">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <style>
+    :root {
+      --bg: #f4f6fa; --surface: #ffffff; --text: #182033; --muted: #5b6579;
+      --border: #dbe1ec; --primary: #1f5fbf; --primary-soft: #e3edfc;
+      color-scheme: light;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1420; --surface: #171e2d; --text: #e6eaf2; --muted: #9aa4b8;
+        --border: #2c3650; --primary: #6ea1f0; --primary-soft: #1d2c4a;
+        color-scheme: dark;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-text-size-adjust: 100%;
+    }
+    main {
+      max-width: 760px; margin: 0 auto;
+      padding: calc(2rem + env(safe-area-inset-top)) calc(1rem + env(safe-area-inset-right)) calc(3rem + env(safe-area-inset-bottom)) calc(1rem + env(safe-area-inset-left));
+    }
+    .brand { display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 700; color: var(--text); text-decoration: none; }
+    .brand img { width: 2rem; height: 2rem; border-radius: 8px; }
+    h1 { font-size: 1.9rem; line-height: 1.2; margin: 1.25rem 0 0.25rem; }
+    h2 { font-size: 1.15rem; margin: 2rem 0 0.5rem; }
+    .muted { color: var(--muted); margin-top: 0; }
+    .summary { background: var(--primary-soft); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.2rem; margin: 1.5rem 0; }
+    .summary p { margin: 0; }
+    a { color: var(--primary); }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.35rem; }
+    .back {
+      display: inline-flex; align-items: center; gap: 0.35rem; min-height: 44px; padding: 0.5rem 1rem;
+      border: 1px solid var(--border); border-radius: 10px; background: var(--surface);
+      color: var(--primary); font-weight: 600; text-decoration: none;
+    }
+    .back:hover { border-color: var(--primary); }
+    .topline { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+    footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="topline">
+      <a class="brand" href="index.html"><img src="icons/icon-192.png" alt=""> ReadyRN</a>
+      <a class="back" href="index.html">← Back to ReadyRN</a>
+    </div>
+    <h1>Support</h1>
+    <p class="muted">Help with the ReadyRN study app</p>
+
+    <div class="summary">
+      <p><strong>Need help?</strong> Email <a href="mailto:hello@motorcoachnav.com">hello@motorcoachnav.com</a>.</p>
+    </div>
+
+    <h2>What ReadyRN is</h2>
+    <p>ReadyRN is a study app for nursing students preparing for the NCLEX-RN exam. It has original practice questions with rationales, a Test Prep plan that brings missed questions back until you master them, adaptive exam simulations, study by Client Needs category, topic or content area, and a quick reference. It works offline and needs no account.</p>
+
+    <h2>How your progress is saved</h2>
+    <ul>
+      <li>Progress saves automatically on your device after every answer. There is nothing to sign in to.</li>
+      <li>If you leave in the middle of a practice session, a simulation or Test Prep, you can pick up where you left off. Use <strong>Resume</strong> or <strong>Continue Test Prep</strong> on the Dashboard.</li>
+      <li>Progress stays on the device you study on. ReadyRN does not sync it between devices or send it anywhere.</li>
+      <li>Deleting the app (or, for the web app, clearing your browser's website data) deletes your progress.</li>
+    </ul>
+
+    <h2>Resetting your progress</h2>
+    <ul>
+      <li><strong>Everything:</strong> on the Dashboard, scroll to the bottom and tap <strong>Reset all progress</strong>. This clears your answer history, flags, results and any unfinished session, and it can't be undone.</li>
+      <li><strong>Only Test Prep:</strong> on the Test Prep tab, under Plan settings, tap <strong>Start over</strong> to restart the same plan, or <strong>End this plan</strong> to set up a different one. Your other practice history is kept.</li>
+      <li><strong>An unfinished session:</strong> tap <strong>Discard</strong> on its card on the Dashboard.</li>
+    </ul>
+
+    <h2>Reporting a question error</h2>
+    <p>If you think a question, answer or rationale is wrong or unclear, please tell us. Email <a href="mailto:hello@motorcoachnav.com?subject=ReadyRN%20question%20report">hello@motorcoachnav.com</a> and include:</p>
+    <ul>
+      <li>The first few words of the question, or a screenshot of it with its rationale</li>
+      <li>What you think is wrong, and a source if you have one (for example a textbook or guideline)</li>
+    </ul>
+    <p>Every question is original and reviewed for accuracy, and reports help us fix mistakes in the next update.</p>
+
+    <h2>Other questions</h2>
+    <p>For anything else, including problems with the app, email <a href="mailto:hello@motorcoachnav.com">hello@motorcoachnav.com</a>. Telling us your device and iOS version helps. How the app handles information is described in the <a href="privacy.html">Privacy Policy</a>.</p>
+
+    <p><a class="back" href="index.html">← Back to ReadyRN</a></p>
+
+    <footer>
+      ReadyRN is a study aid, not medical advice. &copy; 2026 ReadyRN. ReadyRN is not affiliated with or endorsed by NCSBN.
+    </footer>
+  </main>
+</body>
+</html>
